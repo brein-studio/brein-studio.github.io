@@ -1,7 +1,22 @@
 # BRein Studio website
 
-Static website for GitHub Pages. No build process or credentials are required. The site resolves published stable binary releases from `brein-studio/brein-studio`, version 3.3.5 or later. Drafts, pre-releases and older releases do not activate download links. If the public API fails, a link to the 3.3.5 release is offered instead.
+Jekyll / Just the Docs. All six pages are Markdown files. GitHub Pages builds the site from `main` (repository root). Do not add `.nojekyll`.
 
-Preview locally from this directory: `python3 -m http.server 8081 --bind 127.0.0.1`.
+- `index.md`: home
+- `download.md`: installations
+- `features.md`: scientific and technical capabilities
+- `getting_started.md`: documentation
+- `license.md`: academic license
+- `acknowledgements.md`: ProB and third-party references
+- `_sass/custom/custom.scss`: original style, lightly refreshed
+- `assets/js/brein-release.js`: automatically resolves the latest complete stable release. Version 3.3.5 is the static fallback, including when JavaScript is disabled.
+- `assets/policy-automaton.svg`: conceptual illustration extracted from the previous website.
 
-The diagram is a conceptual illustration, not experimental data. No B model files or proprietary Java sources are distributed in this site. The official manual and license are unchanged. GitHub Pages must serve the root of the chosen publishing branch; `.nojekyll` disables Jekyll processing.
+Local preview (with Ruby and Bundler installed):
+
+```sh
+bundle install
+bundle exec jekyll serve --host 127.0.0.1 --port 8082
+```
+
+Open http://127.0.0.1:8082. The original Gemfile and lockfile are retained; use a compatible Ruby/Bundler installation. Do not copy the old `_site`, Git history, credentials, private models or `infos.txt` into the website.

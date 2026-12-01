@@ -1,0 +1,25 @@
+title: BRein Studio
+description: Reinforcement learning with formal methods
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+url: https://brein-studio.github.io
+baseurl: ""
+logo: "/assets/brand.png"
+favicon_ico: "/assets/icon.png"
+nav_enabled: true
+search_enabled: true
+color_scheme: light
+heading_anchors: true
+aux_links:
+  GitHub Repository:
+    - https://github.com/brein-studio/brein-studio
+  Contact:
+    - mailto:akram.idani@univ-grenoble-alpes.fr
+footer_content: "Copyright &copy; 2026 Université Grenoble Alpes. All rights reserved."
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - infos.txt

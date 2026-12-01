@@ -1,0 +1,198 @@
+.side-bar {
+  background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+  border-right: none;
+}
+
+.site-title {
+  color: white !important;
+  font-weight: 800;
+}
+
+.site-title:hover {
+  background: transparent;
+}
+
+/* Menu général */
+.nav-list {
+  margin-top: 1rem;
+}
+
+/* Entrées principales */
+.nav-list .nav-list-item .nav-list-link {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.05);
+
+  border-radius: 8px;
+  margin: 4px 8px;
+  padding: 10px 14px;
+
+  font-weight: 500;
+
+  transition: all 0.15s ease;
+}
+
+.nav-list .nav-list-item .nav-list-link:hover {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.nav-list .nav-list-item .nav-list-link.active {
+  background: #2563eb;
+  color: white !important;
+  font-weight: 700;
+}
+
+/* Icône d'expansion */
+.nav-list .nav-list-item .nav-list-expander {
+  color: #a78bfa;
+}
+
+/* Sous-menu */
+.nav-list .nav-list {
+  margin-top: 6px;
+}
+
+.nav-list .nav-list .nav-list-item .nav-list-link {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.035);
+
+  margin-left: 18px;
+  padding-left: 14px;
+
+  font-weight: 400;
+}
+
+.nav-list .nav-list .nav-list-item .nav-list-link:hover {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.10);
+}
+
+.nav-list .nav-list .nav-list-item .nav-list-link.active {
+  background: #2563eb;
+  color: white !important;
+}
+
+/* Barre de recherche */
+
+
+
+
+/* Séparateur sous le titre */
+.site-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.warning {
+  background: #fef3c7;
+  border-left: 4px solid #f59e0b;
+
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.9rem;
+
+  border-radius: 6px;
+}
+
+.warning p {
+  margin: 0;
+}
+
+.info {
+  background: #dbeafe;
+  border-left: 4px solid #3b82f6;
+
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.9rem;
+
+  border-radius: 6px;
+
+  color: #1e3a8a;
+}
+
+.info p {
+  margin: 0;
+}
+
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+
+  border: 1px solid #334155;
+  border-radius: 10px;
+
+  padding: 1rem 1.2rem;
+  margin: 1rem 0;
+
+  overflow-x: auto;
+
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+code {
+  color: #da3838;
+}
+
+code {
+  font-size: .9em;
+  font-weight: 400;
+}
+
+.nav-list-expander {
+  color: white !important;
+  background: transparent !important;
+  opacity: 1 !important;
+}
+
+.nav-list-expander:hover {
+  color: white !important;
+  background: transparent !important;
+}
+
+.nav-list-expander svg {
+  fill: white !important;
+}
+
+
+
+
+/* BRein Studio identity and restrained documentation styling. */
+.site-title { padding: .8rem 1rem; }
+.site-logo { background-color: #fff; background-origin: content-box; background-size: contain; background-position: center; background-repeat: no-repeat; width: 100%; height: 100%; padding: 8px; border-radius: 6px; max-width: 220px; }
+.site-title:hover { background: transparent !important; }
+.site-header .site-button, .site-nav .nav-list-expander { color: #fff; }
+.site-footer { color: #cbd5e1; }
+.site-footer a { color: #dbeafe; }
+.main-content h1, .main-content h2 { color: #173b61; letter-spacing: -.025em; }
+.main-content h1 { font-weight: 750; line-height: 1.15; }
+.main-content h2 { font-weight: 650; }
+.main-content h3 { color: #23486c; }
+.main-content p { line-height: 1.65; }
+.main-content a:not(.btn) { color: #245c98; }
+.main-content .btn-primary { background: #245c98; color: white; }
+.main-content .btn-primary:hover { background: #173b61; }
+.main-content .lead { font-size: 1.14rem; color: #526579; max-width: 52rem; }
+.main-content .eyebrow { color: #a64c16; font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.main-content .hero-automaton { display: block; width: 100%; max-width: 720px; margin: 1.5rem auto .5rem; border-radius: 10px; }
+.main-content .figure-caption { color: #62758a; text-align: center; font-size: .82rem; margin-bottom: 2rem; }
+.main-content .release-status { color: #526579; border-left: 3px solid #2563eb; padding: .5rem .85rem; background: #f0f6fc; font-size: .9rem; }
+.main-content table { font-size: .9rem; }
+.main-content th { background: #f1f5f9; }
+.main-content td, .main-content th { min-width: 0; }
+@media (min-width: 50rem) { .main-content { max-width: 65rem; } .site-header { height: 76px; max-height: 76px; } .main-header { height: 76px; } }
+@media (max-width: 49.99rem) { .site-logo { max-width: 195px; } .site-title { min-height: 60px; } }
