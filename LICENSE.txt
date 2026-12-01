@@ -1,0 +1,52 @@
+BRein Studio — Academic Use License
+
+Copyright (c) 2026 University Grenoble Alpes (UGA).
+All rights reserved.
+
+1. Proprietary software
+BRein Studio is proprietary software protected by copyright and other
+applicable intellectual property rights. It is not open-source software.
+Access to the source code, where specifically authorized, does not transfer
+ownership or grant any open-source rights. All rights not expressly granted
+under this license are reserved.
+
+2. Permitted academic use
+BRein Studio is distributed for research and educational purposes only.
+A limited, non-exclusive, non-transferable, royalty-free license is granted
+to authorized recipients to install and use the software for non-commercial
+academic research, teaching and learning, and to make copies necessary for
+such use. No right to sublicense is granted.
+
+3. Professional and commercial use
+Any industrial, commercial or other professional use outside the permitted
+academic scope, including use in the provision of commercial services,
+requires prior written authorization and a separate license agreement from
+the rights holder. For professional licensing inquiries, please contact:
+Akram.Idani@univ-grenoble-alpes.fr
+
+4. Restrictions
+Except to the extent expressly permitted by this license or mandatory
+applicable law, no part of BRein Studio, including its source code and
+documentation, may be copied, modified, published, redistributed,
+sublicensed, sold or made available to third parties without the prior
+written permission of the rights holder. Copyright and proprietary notices
+must not be removed or altered. Authorized access to source code is subject
+to these restrictions.
+
+5. Third-party components and research outputs
+This license applies to the proprietary BRein Studio software and its
+own documentation. Third-party components remain subject to their own
+license terms; this license does not restrict rights granted by those terms.
+Users' own models, research data and results are not transferred to the
+rights holder by this license. Any BRein Studio or third-party code included
+in generated artifacts remains subject to its applicable license terms.
+
+6. Disclaimer
+BRein Studio is provided as is, without warranties of any kind, express or
+implied, to the extent permitted by applicable law. Users are responsible
+for validating the suitability of the software and its results for their
+intended purpose. To the extent permitted by applicable law, the rights
+holder shall not be liable for damages arising from use of the software.
+
+For academic access, professional licensing or other permissions, contact:
+Akram.Idani@univ-grenoble-alpes.fr
