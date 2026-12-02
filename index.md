@@ -6,7 +6,7 @@ nav_order: 1
 
 # Reinforcement learning with formal methods
 
-![A B specification and ProB provide a transition system; a policy selects actions, illustrated by an orange path through the states.]({{ '/assets/policy-automaton.svg' | relative_url }}){: .hero-automaton }
+![A B specification and ProB provide a transition system; a policy selects actions, illustrated by an orange path through the states.]({{ '/assets/policy.png' | relative_url }}){: .hero-automaton }
 
 ## What is BRein Studio?
 
