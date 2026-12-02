@@ -4,28 +4,26 @@ title: Home
 nav_order: 1
 ---
 
-# Reinforcement learning with formal methods
+# Specification-Driven Safe RL
 
-![A B specification and ProB provide a transition system; a policy selects actions, illustrated by an orange path through the states.]({{ '/assets/policy.png' | relative_url }}){: .hero-automaton }
+![]({{ '/assets/policy.png' | relative_url }}){: .hero-automaton }
 
 ## What is BRein Studio?
 
 
-BRein Studio is a novel tool for Specification-Driven Safe Reinforcement Learning. It connects formal verification with ProB, and RL agents in a single environment.
+BRein Studio enables reinforcement learning agents to be trained directly on formal B specifications.
 
-Instead of implementing environment dynamics manually, an agent can interact with a formal B specification through the ProB animator and model-checker. The specification defines the states and enabled operations; rewards and learning parameters determine the policy to be learned.
+Rather than manually implementing the environment dynamics, users simply provide a B specification. The agent interacts with the formal model through the ProB animator and model checker. The specification defines the state space and enabled operations, while rewards and learning parameters guide the learning process.
 
-BRein Studio supports both online reinforcement learning and planning on explored finite state spaces, as well as policy evaluation and code generation for supported models.
+BRein Studio supports both online reinforcement learning and planning over explored finite state spaces, together with policy evaluation and code generation (for supported models).
 
 ## From specification to deployment
 
-| Stage | Capabilities |
-|:--|:--|
 | **Model** | Edit B specifications, animate states with ProB and VisB, configure supported stochastic dynamics with SimB. |
 | **Verify** | Explore reachable states, check invariants and investigate reachability. |
 | **Train** | Learn policies with online RL and dynamic programming algorithms. |
 | **Analyze** | Evaluate fixed policies, inspect decisions, compare learning histories and benchmark performance. |
-| **Deploy** | Export supported finite environments and policies for C and Python/Gymnasium. |
+| **Deploy** | Export supported finite environments and policies for C and Python. |
 
 [Explore the features]({{ '/features.html' | relative_url }}){: .btn }
 [Getting started]({{ '/getting_started.html' | relative_url }}){: .btn }
