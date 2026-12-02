@@ -4,11 +4,11 @@ title: Home
 nav_order: 1
 ---
 
-# Specification-Driven Safe Reinforcement Learning
+## Specification-Driven Safe Reinforcement Learning
 
 ![]({{ '/assets/policy.png' | relative_url }}){: .hero-automaton }
 
-## What is BRein Studio?
+### What is BRein Studio?
 
 BRein Studio enables reinforcement learning agents to be trained
 directly on formal B specifications.
@@ -25,7 +25,7 @@ through direct interaction with the formal model and model-based
 planning over explored finite state spaces, together with policy
 evaluation and code generation for supported models.
 
-## From specification to deployment
+### From specification to deployment
 
 | **Model** | Edit B specifications, animate formal models with ProB and VisB, and configure stochastic dynamics with SimB. |
 | **Verify** | Explore reachable states, check invariants and investigate reachability properties. |
@@ -37,7 +37,7 @@ evaluation and code generation for supported models.
 [Getting started]({{ '/getting_started.html' | relative_url }}){: .btn }
 [Download]({{ '/download.html' | relative_url }}){: .btn .btn-primary }
 
-## Research and education
+### Research and education
 
 BRein Studio is developed at Université Grenoble Alpes.
 It is distributed as a standalone application for macOS,
