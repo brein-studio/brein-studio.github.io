@@ -196,3 +196,14 @@ code {
 .main-content td, .main-content th { min-width: 0; }
 @media (min-width: 50rem) { .main-content { max-width: 65rem; } .site-header { height: 76px; max-height: 76px; } .main-header { height: 76px; } }
 @media (max-width: 49.99rem) { .site-logo { max-width: 195px; } .site-title { min-height: 60px; } }
+
+.hero-automaton {
+  display: block;
+  width: 100%;
+  margin: 24px auto;
+  padding: 16px;
+  border: 1px solid #d5dce5;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
