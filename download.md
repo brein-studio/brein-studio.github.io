@@ -24,10 +24,28 @@ Links are updated automatically when a new stable release is available. If the G
 
 ## macOS
 
-Open the DMG and drag BRein Studio into Applications. Choose the Apple Silicon or Intel build according to your Mac.
+1. Download the DMG for your Mac (Apple Silicon or Intel).
+2. Open the DMG and drag BRein Studio into the Applications folder.
+3. Launch BRein Studio from Applications.
 
-The macOS distribution is not notarized. macOS may block its first launch. Verify the origin and checksum of the file before allowing an exception through **System Settings → Privacy & Security**, if offered by macOS.
+The macOS distribution is not notarized by Apple. If macOS blocks the first launch, verify the origin of the downloaded DMG and its SHA-256 checksum against the published checksums before proceeding.
 {: .warning }
+
+After verification, open Terminal and run the following command once for the installed application:
+
+```bash
+xattr -dr com.apple.quarantine /Applications/BReinStudio.app
+```
+
+You can then launch BRein Studio normally from Applications, or run:
+
+```bash
+open /Applications/BReinStudio.app
+```
+
+The first command removes the quarantine attribute from BRein Studio only; it does not disable Gatekeeper globally. Alternatively, use **System Settings → Privacy & Security → Open Anyway**, if offered by macOS.
+
+No separate Java installation is required.
 
 ## Windows
 
